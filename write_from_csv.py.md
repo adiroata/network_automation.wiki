@@ -1,0 +1,1 @@
+This script reads a CSV files in order to pass commands to a Cisco router via Telnet.
