@@ -1,0 +1,1 @@
+This is a simple SNMPv2 poller which returns the hostname, interface, description and configured IPv4 address.
